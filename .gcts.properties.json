@@ -1,0 +1,12 @@
+{
+  "name": "karinsp-testgpg",
+  "version": "1.0.0",
+  "description": "KarinSp-TestGPG",
+  "repositoryLayout": {
+    "format": "json",
+    "formatVersion": "6",
+    "metaInformation": ".gctsmetadata/",
+    "tableContent": "true",
+    "keepClient": "false"
+  }
+}
