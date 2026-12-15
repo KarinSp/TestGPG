@@ -1,0 +1,6 @@
+CLASS /tobedel/clnogpg DEFINITION
+  PUBLIC
+  FINAL
+  CREATE PUBLIC .
+
+  PUBLIC SECTION.

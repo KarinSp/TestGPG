@@ -1,0 +1,31 @@
+[
+ {
+  "table":"TRNSPACET",
+  "data":
+  [
+   {
+    "NAMESPACE":"/TOBEDEL/",
+    "ROLE":"P",
+    "REPLICENSE":"20457522830607639425",
+    "SSCRFLAG":"",
+    "SAPFLAG":"",
+    "GEN_ONLY":"",
+    "CHANGEUSER":"_SAPD039662",
+    "CHANGEDATE":"2025-09-16",
+    "MT_TYPE":""
+   }
+  ]
+ },
+ {
+  "table":"TRNSPACETT",
+  "data":
+  [
+   {
+    "NAMESPACE":"/TOBEDEL/",
+    "SPRAS":"E",
+    "DESCRIPTN":"Test Namespace for Multioff Deimplementation",
+    "OWNER":"D039662"
+   }
+  ]
+ }
+]
